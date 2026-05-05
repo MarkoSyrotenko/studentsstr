@@ -1,0 +1,5 @@
+﻿  students.cpp
+C:\Users\Nim\source\repos\students\students\academy.h(38,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'students.cpp')
+  
+  students.vcxproj -> C:\Users\Nim\source\repos\students\x64\Debug\students.exe
