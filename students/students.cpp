@@ -5,7 +5,8 @@ using namespace std;
 
 int main()
 {
-	uint size, choice;
+	bool inmenu = true;
+	uint size;
 	cout << "Enter size: ";
 	cin >> size;
 
@@ -15,24 +16,15 @@ int main()
 	{
 		students[i] = createStudent();
 	}
-	
-	do {
-		for (uint i = 0; i < size; i++)
-		{
-			showStudent(students[i]);
-		}
-		cout << "0 - exit\t1 - add a student\t2 - delete a student\n";
-		cin >> choice;
-		switch (choice)
-		{
-		case 1:
-			students = addStudent(students, &size);
-			break;
-		case 2:
-			students = deleteStudent(students, &size);
-			break;
-		}
-	} while (choice != 0);
+
+	while (inmenu)
+	{
+		system("cls");
+		cout << "STUDENT LIST\n\n";
+		showAllStudents(students, size);
+		cout << "----------------------------\n";
+		students = menu(students, &size, &inmenu);
+	}
 	
 	clear(students, size);
 	return 0;
